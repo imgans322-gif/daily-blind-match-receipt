@@ -18,6 +18,8 @@ RECEIPT = (
 
 
 def main() -> None:
+    if not 1 <= len(RECEIPT) <= 280:
+        raise ValueError("receipt length outside the 1-280 character gate")
     print(RECEIPT)
     if os.path.isdir("/output"):
         path = "/output/entry.txt"
