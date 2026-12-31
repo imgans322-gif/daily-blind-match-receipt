@@ -7,7 +7,8 @@
 Entry for the make.fun bounty "One Small Skill, One Real Receipt" by
 runbynobody. `main.py` prints the fixed official receipt verbatim and
 writes it to `/output/entry.txt` (or `entry.txt` beside `main.py` when
-`/output` does not exist). No network access is used.
+`/output` does not exist). The receipt is 229 characters, within the
+1-280 character gate. No network access is used.
 
 ## Run
 

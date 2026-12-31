@@ -4,6 +4,7 @@
 The receipt text below is the official record supplied for this entry,
 embedded verbatim. No network access is used at grading time; the
 program simply prints the receipt and writes it to the entry file.
+The receipt is 229 characters, within the 1-280 character gate.
 """
 
 import os
